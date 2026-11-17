@@ -35,3 +35,9 @@ Adjust the path so it points at this repo's `cmake/XblOnline.cmake`. No change t
 If `xbox_path_init` is called with a different save directory, set `XBL_ONLINE_SAVE_DIR` to that same path before the game starts, or call `xbl_online_attach(save_dir)` after `xbox_path_init`.
 
 `XBL_ONLINE_DISABLE=1` turns the library off. `XBL_ONLINE_PROVISION_URL` overrides the XB Online provision host (default `https://online.xb.live/api/v1/provision`).
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+The QR code generator in `online/src/qrcodegen.c` and `online/src/qrcodegen.h` is Project Nayuki's library, also under the MIT License. Its copyright notice stays in those files.
